@@ -1,0 +1,53 @@
+<!--Create an HTML page to design a Student Registration Form using form tag. 
+Fields should include: 
+ Name 
+ Email 
+ Mobile Number 
+ Course 
+ Address 
+ Submit button -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h2{
+            text-align: center;
+            padding-top: 2%;
+        }
+        #di{
+            background-color: aliceblue;
+            width: 600px;
+            height: 400px;
+            text-align: center;
+        }
+        #i1,#i2,#i3,#add,s1,#btn{ 
+            text-align: center;
+            margin:10px 0px 0px 30px;
+        }
+        
+    </style>
+</head>
+<body>
+    <center>
+    <div id="di">
+        <h2>Registration Form</h2>
+    <form>
+
+        <input type="text" name="" id="i1" placeholder="Enter Your Namer"><br>
+        <input type="email" name="" id="i2" placeholder="Enter Email "><br>
+        <input type="tel" name="" id="i3" placeholder="Enter Your Contact Number"><br><br>
+       <strong style=" margin:10px 10px 10px 40px;"> Select your course: </strong><br>
+        <input type="radio" name="Course" id="" value="course">BCA
+        <input type="radio" name="Course" id="" value="course">MCA <br>
+         <strong>Enter you Address here:</strong><br>
+        <textarea name="address" id="add" rows="5" cols="16"></textarea><br>
+        <button type="submit" id="btn" style="width: 100px ; height: auto; background-color:blue; color: azure;">Submit</button>
+    </form>
+    </div>
+    </center>
+</body>
+</html>
